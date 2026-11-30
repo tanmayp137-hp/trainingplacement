@@ -1,14 +1,42 @@
-import math 
-class circle :
-    def __init__(self , radius ):
-        self.radius = radius 
-        
-    def calculatearea(self):
-        area =math.pi * self.radius * self.radius 
-        return area
+class Dog :
+    def  __init__(self ,name ,breed):
+       self.name = name
+       self.breed=breed
+       
+    def dog_details(self) :
+        return(f"My dog name is {self.name} and breed is {self.breed}") 
     
-radius = float(input("Enter radius :"))
+# creating an object
 
-c1 = circle(radius)
+dog1 = Dog("Tommy" ,"Labrador ")
+dog2 = Dog("Bruno", "German Shepherd")
+dog3 = Dog("Rocky", "Pug")
+dog4 = Dog("Max", "Bulldog")
+dog5 = Dog("Buddy", "Golden Retriever")
 
-print("Area of circle :",c1.calculatearea())
+
+# Access attributes and methods
+print(dog1.name)
+print(dog1.breed)
+print(dog1.dog_details())
+
+print(dog2.name)
+print(dog2.breed)
+print(dog2.dog_details())
+
+print(dog3.name)
+print(dog3.breed)
+print(dog3.dog_details())
+
+print(dog4.name)
+print(dog4.breed)
+print(dog4.dog_details())
+
+print(dog5.name)
+print(dog5.breed)
+print(dog5.dog_details())
+
+    
+    
+   
+ 
