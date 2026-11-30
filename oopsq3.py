@@ -15,4 +15,3 @@ print(my_course.Number)
 print(my_course.course_details)
         
         
-    
