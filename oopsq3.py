@@ -12,7 +12,7 @@ my_course =course("Aiml",4)
 #access attributes and methods 
 print(my_course.course_name)
 print(my_course.Number)
-
+print(my_course.course_details)
         
         
     
