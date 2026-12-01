@@ -1,18 +1,19 @@
-class calculator :
-    def __init__(self, addition,subtraction, multiplication) :
-        self.addition = addition
-        self.subtraction = subtraction
-        self.multiplication = multiplication
+class Grandfather :
+    def grandfather_info(self) :
+       print("Inside grandfather") 
+       
+       
+class father(Grandfather) :
+    def father_info(self):
+        print("Inside father")
         
-    def calculator_details(self) :
-        return(f"Addition is {self.addition} ,Subtraction is {self.subtraction} , Multiplication is {self.multiplication}")
-    
+class daughter(father) :
+    def daughter_info(self):
+        print("Father is with daughter")
+        
+        
+sc =daughter()
 
-    
-my_calculator = calculator(10,5,50)
-
-print( "Add :" ,my_calculator.addition)
-
-print("Sub : " ,my_calculator.subtraction)
-
-print("mult : " ,my_calculator.multiplication)
+sc.grandfather_info
+sc.father_info
+sc.daughter_info
