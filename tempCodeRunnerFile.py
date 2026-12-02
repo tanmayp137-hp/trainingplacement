@@ -1,31 +1,39 @@
-class student:
-    def __init__(self, name, roll_no, marks):
-         self.name = name
-         self.roll_no = roll_no
-         self.marks = marks
-
-    def display(self):
-         print("name:",self.name)
-         print("roll number:",self.roll_no)
-         print("marks:",self.marks)
-
-class student_management_system:
-    def __init__(self):
-        self.students = []
-
-    def add_student(self, name, roll_no, marks):
-        student = student(name,roll_no, marks)
-        self.students.append(student)
+class employee :
+    def __init__(self,name,age ,salary):
+        self.name = name
+        self.age = age
+        self.salary=salary
+        
+    def display(self) :
+        print("Name : " ,self.name)
+        print("Age:",self.age)
+        print("Salary :",self.salary)
+        
+class employee_management_system :
+    def __init__(self) :
+        self.employees = []
+        
+    def add_employee(self ,name,age ,salary):
+        e = employee(name,age,salary)
+        self.employees.append(e)
         return True
     
-    def display_students(self):
-        for student in self.students:
-            print(f"Name: {student['name']}, Age: {student['age']}, Grade: {student['grade']}")
+    def find_employee(self, name):
+        for employee in self.employees:
+            if employee.name == name:
+                return employee
     
-    def main():
-             system = student_management_system()
-             system.add_student("sawari", 20, "80")
-             system.display_students()
-             
-    if __name__ == "__main__":
-     main()
+    def display_employees(self):
+        for e in self.employees:
+            print(f"Name: {e.name}, Age: {e.age}, Salary: {e.salary}")
+            
+            
+    def main(self):
+        system = employee_management_system()
+        system.add_employee("tanmay", 20, 80000)
+        system.display_employees()
+        
+        
+if __name__ == "__main__":
+    obj = employee_management_system()
+    obj.main()
