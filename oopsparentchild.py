@@ -11,7 +11,7 @@ class dog(animal) :
     def __init__(self ,name ,legs):
         self.name = name
         self.legs = legs    
-        
+            
     def get_name(self):
         return self.name
     
