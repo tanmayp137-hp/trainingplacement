@@ -28,8 +28,8 @@ try:
     # 4. Insert student records (INSERT IGNORE prevents errors if run twice)
     sql = "INSERT IGNORE INTO students (id, name, age, city) VALUES (%s, %s, %s, %s)"
     values = [
-        (1, "Sawari", 20, "Mumbai"),
-        (2, "Siddhi", 21, "Pune"),
+        (1, "Tanmay", 20, "Mumbai"),
+        (2, "om", 21, "Pune"),
         (3, "Aryan", 20, "Navi Mumbai")
     ]
 
