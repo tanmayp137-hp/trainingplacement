@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Detail</title>
+</head>
+<body>
+    <h2>Employee Detail</h2>
+    <p><strong>Name:</strong> {{ employee.emp_name }}</p>
+    <p><strong>Salary:</strong> {{ employee.emp_salary }}</p>
+    <p><strong>Experience:</strong> {{ employee.emp_experience }} years</p>
+    <p><strong>Department:</strong> {{ employee.department.dept_name }}</p>
+    <br>
+    <a href="{% url 'employee_list' %}">Back to List</a>
+</body>
+</html>
